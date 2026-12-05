@@ -18,8 +18,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4198934055529"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd685.okcdn.ru/?expires=1796570474192&srcIp=13.86.140.149&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.1&type=5&sig=Uq7krSYFACs&ct=0&urls=95.163.35.31&clientType=0&zs=43&id=3276784994921&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd685.okcdn.ru/?expires=1796570474192&srcIp=13.86.140.149&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.1&type=5&sig=Uq7krSYFACs&ct=0&urls=95.163.35.31&clientType=0&zs=43&id=3276784994921&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "SHREK",
@@ -40,9 +42,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4190108322409"
     ],
-    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1796535683203&srcIp=18.214.123.177&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=V8a-rVczD_Y&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8",
+    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1796570487311&srcIp=13.86.140.149&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=vGaBeNpmsd0&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd760.okcdn.ru/?expires=1796535683203&srcIp=18.214.123.177&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=V8a-rVczD_Y&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8"
+      "https://vd760.okcdn.ru/?expires=1796570487311&srcIp=13.86.140.149&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=vGaBeNpmsd0&ct=0&urls=176.112.172.77&clientType=0&zs=43&id=3266623965801&rjr=8"
     ]
   },
   {
