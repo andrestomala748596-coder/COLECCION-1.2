@@ -18,9 +18,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2864508373670"
     ],
-    "URL_DIRECTA": "https://vd447.okcdn.ru/expires/1796933004571/srcIp/135.119.109.168/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.92/type/5/sig/7mNzHfn-Rn0/ct/8/urls/185.226.55.34/clientType/0/zs/43/id/15495831423732/rjr/8/video/",
+    "URL_DIRECTA": "https://vd447.okcdn.ru/expires/1796992465409/srcIp/4.149.246.55/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.92/type/5/sig/NmoCZIEDpkU/ct/8/urls/185.226.55.34/clientType/0/zs/43/id/15495831423732/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd447.okcdn.ru/expires/1796933004571/srcIp/135.119.109.168/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.92/type/5/sig/7mNzHfn-Rn0/ct/8/urls/185.226.55.34/clientType/0/zs/43/id/15495831423732/rjr/8/video/"
+      "https://vd447.okcdn.ru/expires/1796992465409/srcIp/4.149.246.55/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/176.112.172.92/type/5/sig/NmoCZIEDpkU/ct/8/urls/185.226.55.34/clientType/0/zs/43/id/15495831423732/rjr/8/video/"
     ]
   },
   {
@@ -42,8 +42,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2867616287398"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd568.okcdn.ru/expires/1796992470075/srcIp/4.149.246.55/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.80/type/5/sig/s-k8hjvfCho/ct/8/urls/185.180.203.34/clientType/0/zs/43/id/15495937329908/rjr/8/video/",
+    "URLS_DIRECTAS": [
+      "https://vd568.okcdn.ru/expires/1796992470075/srcIp/4.149.246.55/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.80/type/5/sig/s-k8hjvfCho/ct/8/urls/185.180.203.34/clientType/0/zs/43/id/15495937329908/rjr/8/video/"
+    ]
   },
   {
     "CATEGORIA": "LIBEREN_A_WILLY",
@@ -64,8 +66,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2868884998822"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd678.okcdn.ru/expires/1796992475565/srcIp/4.149.246.55/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.29/type/5/sig/53R5BB76sno/ct/8/urls/185.226.55.96/clientType/0/zs/43/id/20196088089144/rjr/8/scl/5/video/",
+    "URLS_DIRECTAS": [
+      "https://vd678.okcdn.ru/expires/1796992475565/srcIp/4.149.246.55/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.23.29/type/5/sig/53R5BB76sno/ct/8/urls/185.226.55.96/clientType/0/zs/43/id/20196088089144/rjr/8/scl/5/video/"
+    ]
   },
   {
     "CATEGORIA": "LIBEREN_A_WILLY",
@@ -86,9 +90,7 @@
     "URLS_OKRU": [
       "https://ok.ru/video/2869470825126"
     ],
-    "URL_DIRECTA": "https://vd355.okcdn.ru/expires/1796933013329/srcIp/135.119.109.168/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.29.133/type/5/sig/bvBHtyw09RU/ct/8/urls/185.226.55.26/clientType/0/zs/43/id/20282148653624/rjr/8/video/",
-    "URLS_DIRECTAS": [
-      "https://vd355.okcdn.ru/expires/1796933013329/srcIp/135.119.109.168/pr/10/srcAg/CHROME/rjz/43/ch/-536166974/ms/178.237.29.133/type/5/sig/bvBHtyw09RU/ct/8/urls/185.226.55.26/clientType/0/zs/43/id/20282148653624/rjr/8/video/"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   }
 ]

@@ -40,8 +40,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/4190108322409"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd760.okcdn.ru/?expires=1796992881870&srcIp=4.149.246.55&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=R8nTujRfSY8&ct=0&urls=178.237.29.9&clientType=0&zs=43&id=3266623965801&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd760.okcdn.ru/?expires=1796992881870&srcIp=4.149.246.55&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.37&type=5&sig=R8nTujRfSY8&ct=0&urls=178.237.29.9&clientType=0&zs=43&id=3266623965801&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "SHREK",
