@@ -18,8 +18,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111228074601"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd561.okcdn.ru/expires/1797504967586/srcIp/4.155.237.4/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.23.72/type/3/sig/_ZuxlBI14d8/ct/8/urls/176.112.172.18/clientType/0/zs/43/id/18637034883689/rjr/8/scl/5/video/",
+    "URLS_DIRECTAS": [
+      "https://vd561.okcdn.ru/expires/1797504967586/srcIp/4.155.237.4/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/178.237.23.72/type/3/sig/_ZuxlBI14d8/ct/8/urls/176.112.172.18/clientType/0/zs/43/id/18637034883689/rjr/8/scl/5/video/"
+    ]
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -40,8 +42,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5111154674281"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd559.okcdn.ru/?expires=1797504975723&srcIp=4.155.237.4&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.93&type=3&sig=XT4wRFpNzHg&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=4440642751081&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd559.okcdn.ru/?expires=1797504975723&srcIp=4.155.237.4&pr=10&srcAg=CHROME&rjz=43&ms=185.226.55.93&type=3&sig=XT4wRFpNzHg&ct=0&urls=178.237.29.129&clientType=0&zs=43&id=4440642751081&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -62,9 +66,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5110948760169"
     ],
-    "URL_DIRECTA": "https://vd691.okcdn.ru/expires/1797447790887/srcIp/52.154.133.194/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.7/type/3/sig/sX6w3qYcQZ4/ct/8/urls/185.226.55.32/clientType/0/zs/43/id/9437710060137/rjr/8/video/",
+    "URL_DIRECTA": "https://vd691.okcdn.ru/expires/1797504982829/srcIp/4.155.237.4/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.7/type/3/sig/qxOf3vFl5Vw/ct/8/urls/185.226.55.32/clientType/0/zs/43/id/9437710060137/rjr/8/video/",
     "URLS_DIRECTAS": [
-      "https://vd691.okcdn.ru/expires/1797447790887/srcIp/52.154.133.194/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.7/type/3/sig/sX6w3qYcQZ4/ct/8/urls/185.226.55.32/clientType/0/zs/43/id/9437710060137/rjr/8/video/"
+      "https://vd691.okcdn.ru/expires/1797504982829/srcIp/4.155.237.4/pr/10/srcAg/CHROME/rjz/43/ch/1676822812/ms/176.112.172.7/type/3/sig/qxOf3vFl5Vw/ct/8/urls/185.226.55.32/clientType/0/zs/43/id/9437710060137/rjr/8/video/"
     ]
   },
   {
@@ -86,10 +90,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/5110819523177"
     ],
-    "URL_DIRECTA": "https://vd305.okcdn.ru/?expires=1797447795379&srcIp=52.154.133.194&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=diFSWGxp-L4&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd305.okcdn.ru/?expires=1797447795379&srcIp=52.154.133.194&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.61&type=3&sig=diFSWGxp-L4&ct=0&urls=95.163.35.1&clientType=0&zs=43&id=4440281975401&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "TINKER_BELL",
@@ -110,9 +112,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/9758154361582"
     ],
-    "URL_DIRECTA": "https://ok6-10.vkuser.net/expires/1797448666831/srcIp/52.154.133.194/pr/10/srcAg/CHROME/ch/-536166974/ms/95.142.206.137/type/5/sig/F9Khgksqubw/ct/8/urls/95.163.35.116%3B185.226.55.52/clientType/0/zs/43/id/8415311825646/video/",
+    "URL_DIRECTA": "https://ok6-10.vkuser.net/expires/1797506236593/srcIp/4.155.237.4/pr/10/srcAg/CHROME/ch/-536166974/ms/95.142.206.137/type/5/sig/rgnu46H4hUg/ct/8/urls/95.163.35.116%3B185.226.55.52/clientType/0/zs/43/id/8415311825646/video/",
     "URLS_DIRECTAS": [
-      "https://ok6-10.vkuser.net/expires/1797448666831/srcIp/52.154.133.194/pr/10/srcAg/CHROME/ch/-536166974/ms/95.142.206.137/type/5/sig/F9Khgksqubw/ct/8/urls/95.163.35.116%3B185.226.55.52/clientType/0/zs/43/id/8415311825646/video/"
+      "https://ok6-10.vkuser.net/expires/1797506236593/srcIp/4.155.237.4/pr/10/srcAg/CHROME/ch/-536166974/ms/95.142.206.137/type/5/sig/rgnu46H4hUg/ct/8/urls/95.163.35.116%3B185.226.55.52/clientType/0/zs/43/id/8415311825646/video/"
     ]
   }
 ]
